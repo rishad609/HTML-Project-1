@@ -1,0 +1,7 @@
+
+git init {one time each projec to start gir}
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/rishad609/HTML-Project-1.git
+git push -u origin main
